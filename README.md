@@ -1,7 +1,7 @@
 Hey, I am Mohammed Aqib
 Computer science undergraduate
-<!--
-**aqib2/aqib2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+**aqib2/a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
