@@ -15,4 +15,4 @@ Undergraduate CSE student I write C++ for problem solving, and I'm working towar
 ## Reach me
 
 - GitHub: [@aqib2](https://github.com/aqib2)
-- linkedin: [https://www.linkedin.com/in/mohammed-aqib-901521430/]
+- linkedin: [@Mohammed Aqib](https://www.linkedin.com/in/mohammed-aqib-901521430/)
