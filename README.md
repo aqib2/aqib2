@@ -1,11 +1,11 @@
-## Hi there 👋
-
+Hey, I am Mohammed Aqib
+Computer science undergraduate
 <!--
 **aqib2/aqib2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
+- Currently working on C++ and problem solving for DSA
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
