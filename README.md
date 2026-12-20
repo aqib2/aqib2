@@ -16,3 +16,4 @@ Undergraduate CSE student I write C++ for problem solving, and I'm working towar
 
 - GitHub: [@aqib2](https://github.com/aqib2)
 - linkedin: [@Mohammed Aqib](https://www.linkedin.com/in/mohammed-aqib-901521430/)
+- Email: aqib052007@gmail.com
